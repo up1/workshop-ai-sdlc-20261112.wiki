@@ -2,7 +2,7 @@
 
 
 ## 1. Requirements Gathering
-* Using `interview-me` or `grill-me` or `grilling` skill
+* Use `interview-me` or `grill-me` or `grilling` skill
 * Output=`intent.md`
 
 ```
@@ -17,3 +17,10 @@ Goals
 Feature lists
 * login with username and password
 ``` 
+
+## 2. Create spec from requirement
+* Use `spec-driven-development` or `to-spec` skill
+
+```
+/to-spec read data from @workshop-portal.md
+```
