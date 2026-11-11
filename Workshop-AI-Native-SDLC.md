@@ -24,3 +24,8 @@ Feature lists
 ```
 /to-spec read data from @workshop-portal.md
 ```
+
+or use `prompt or command`
+```
+/spec create spec from file
+```
