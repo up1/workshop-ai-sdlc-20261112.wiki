@@ -32,3 +32,8 @@ or use `prompt or command`
 ```
 /spec create spec from file
 ```
+
+## 3. Create plan/todo from spec
+```
+/planning from file @file:spec.md
+```
