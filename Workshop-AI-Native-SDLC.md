@@ -3,6 +3,9 @@
 * create `intent.md`
 * create `spec.md` from intent
 * create `plan.md` from spec
+```
+Intent => Spec => Plan
+```
 
 ## 1. Requirements Gathering
 * Use `interview-me` or `grill-me` or `grilling` skill
