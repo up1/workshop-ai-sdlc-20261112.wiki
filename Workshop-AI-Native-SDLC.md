@@ -1,4 +1,4 @@
-# Workshop AI Native SDLC
+# Workshop AI Native SDLC from [Skills](https://github.com/addyosmani/agent-skills)
 * user's requirement
 * create `intent.md`
 * create `spec.md` from intent
