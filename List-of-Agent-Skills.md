@@ -9,3 +9,9 @@
 * https://impeccable.style/
 * https://getdesign.md/
 * https://github.com/vercel-labs/agent-skills
+
+## SDLC
+* https://github.com/addyosmani/agent-skills
+* https://github.com/mattpocock/skills
+* https://github.com/cursor/plugins/tree/main/pstack
+* https://github.com/vtno/skills
